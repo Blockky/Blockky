@@ -1,5 +1,5 @@
 <h1 align="center">Low-level dev enthusiast</h1>
-<h3 align="center">Third-year <a href="https://uah.es/es/estudios/estudios-oficiales/grados/Grado-en-Ingenieria-de-Computadores/">Computer Engineering</a> student at the <a href="https://uah.es/es/">University of Alcalá</a></h3>
+<h3 align="center">Third-year <a href="https://en.wikipedia.org/wiki/Computer_engineering">Computer Engineering</a> student at the <a href="https://uah.es/es/">University of Alcalá</a></h3>
 <br>
 <h3 align="left">Programming Languages:</h3>
 <p align="left">
@@ -7,8 +7,7 @@
   [![Asm](https://go-skill-icons.vercel.app/api/icons?i=asm)](https://sourceware.org/binutils/docs/as.pdf)
   [![C](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
   [![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/get-started)
-  [![Rust](https://go-skill-icons.vercel.app/api/icons?i=rust)](https://rust-lang.org/)
-  [![Java](https://skillicons.dev/icons?i=java)](https://www.oracle.com/java/)
+  [![Java](https://raw.githubusercontent.com/Blockky/Blockky/main/images/java.svg)](https://www.oracle.com/java/)
   [![Python](https://skillicons.dev/icons?i=py)](https://www.python.org/)
   
 </p>
