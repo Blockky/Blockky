@@ -7,7 +7,7 @@
   [![Asm](https://go-skill-icons.vercel.app/api/icons?i=asm)](https://sourceware.org/binutils/docs/as.pdf)
   [![C](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
   [![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/get-started)
-  [![Java](https://raw.githubusercontent.com/Blockky/Blockky/main/images/java.svg)](https://www.oracle.com/java/)
+  [![Java](https://raw.githubusercontent.com/Blockky/Blockky/main/images/javaicon.svg)](https://www.oracle.com/java/)
   [![Python](https://skillicons.dev/icons?i=py)](https://www.python.org/)
   
 </p>
